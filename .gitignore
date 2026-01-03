@@ -1,0 +1,13 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (too large for GitHub)
+*.csv
+*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
