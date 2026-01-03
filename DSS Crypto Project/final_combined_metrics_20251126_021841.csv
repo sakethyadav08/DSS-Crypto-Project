@@ -1,0 +1,12 @@
+Cryptocurrency,Total Posts/Tweets,Twitter Count,Reddit Count,Average Sentiment Polarity,Twitter Avg Polarity,Reddit Avg Polarity,Average Subjectivity,Positive Posts,Negative Posts,Neutral Posts,Positive/Negative Ratio,Polarity Std Dev,Total Comments/Retweets,Total Score/Likes,Unique Active Users,Karma-Weighted Polarity,Bitcoin Keyword Frequency,Unique Keyword Count,Top Keywords,Average Post Length,High-Karma User Posts,Potential Bot Accounts
+Bitcoin,1686,0,1686,0.0766,0.0,0.0766,0.383,1078,277,331,3.8917,0.1824,70499,328860,911,0.0434,3415,19,"#bitcoin(2531), #eth(1240), #crypto(1002), #ethereum(905), #btc(884)",886.24,594,0
+Ethereum,1409,0,1409,0.0645,0.0,0.0645,0.4056,838,342,229,2.4503,0.1601,78513,105643,667,-0.0155,1046,19,"#ethereum(2550), #eth(1561), #crypto(923), #btc(534), #bitcoin(512)",1118.25,578,0
+BNB,133,0,133,0.0691,0.0,0.0691,0.3555,80,21,32,3.8095,0.1444,3084,14252,87,0.0069,83,16,"#crypto(100), #btc(44), #bitcoin(39), #eth(39), #ethereum(21)",992.08,65,0
+Cardano,482,0,482,0.0709,0.0,0.0709,0.335,244,71,167,3.4366,0.1679,16696,65271,245,0.0585,414,17,"#bitcoin(268), #btc(146), #crypto(122), #blockchain(67), #defi(65)",685.82,224,0
+Solana,833,0,833,0.0839,0.0,0.0839,0.4009,538,161,134,3.3416,0.1844,19763,31785,506,0.0157,272,19,"#crypto(445), #eth(243), #ethereum(186), #btc(168), #defi(149)",1002.34,223,0
+XRP,541,0,541,0.0699,0.0,0.0699,0.3997,316,130,95,2.4308,0.201,32551,55119,404,0.0535,115,17,"#crypto(218), #btc(66), #bitcoin(49), #eth(32), #defi(23)",407.69,64,0
+Dogecoin,352,0,352,0.1155,0.0,0.1155,0.3799,186,49,117,3.7959,0.261,10701,30784,203,0.1547,78,18,"#crypto(83), #bitcoin(41), #btc(37), #pump(19), #blockchain(15)",416.17,114,0
+Polkadot,290,0,290,0.0892,0.0,0.0892,0.2962,157,27,106,5.8148,0.1518,1753,6821,64,0.0717,37,15,"#crypto(72), #defi(61), #ethereum(50), #blockchain(42), #bitcoin(26)",589.14,184,0
+Avalanche,27,0,27,0.1429,0.0,0.1429,0.36,20,2,5,10.0,0.173,729,670,24,0.0653,27,11,"#ethereum(24), #bitcoin(23), #crypto(20), #moon(7), #btc(4)",861.07,12,0
+Chainlink,258,0,258,0.1223,0.0,0.1223,0.3204,138,15,105,9.2,0.2204,4214,16261,114,0.0851,8,14,"#crypto(56), #blockchain(32), #defi(18), #ethereum(17), #eth(12)",294.57,76,0
+General Crypto,127,127,0,0.0,0.0,0.0,0.0,0,0,127,Inf,0.0,0,0,85,0.0,0,0,,3.0,0,0
